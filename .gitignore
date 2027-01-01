@@ -1,0 +1,25 @@
+# Local samples, annotations, and experiment records
+/data/
+/v0/runs/
+*.mp4
+*.mov
+*.avi
+*.eaf
+
+# Local model files and Python environment
+/models/
+*.safetensors
+*.pt
+*.pth
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Local API keys and environment variables
+/config.toml
+.env
+.env.*
+!.env.example
